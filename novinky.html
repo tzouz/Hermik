@@ -14,7 +14,7 @@
 .menu-toggle{display:none;border:0;background:transparent;padding:8px;cursor:pointer}.menu-toggle span{display:block;width:25px;height:2px;background:var(--ink);margin:5px}
 main{max-width:1120px;margin:auto;padding:70px 24px 90px}.eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#604319}.page-title{font-size:clamp(48px,8vw,82px);letter-spacing:-4px;line-height:.95;margin:12px 0 42px}
 .news-feature{display:grid;grid-template-columns:1fr;max-width:760px;gap:24px;align-items:center;background:rgba(255,232,177,.68);border:1px solid rgba(106,72,23,.25);border-radius:16px;padding:24px;box-shadow:0 12px 34px rgba(99,60,10,.1)}
-.news-feature-image{display:block;width:100%;max-height:520px;object-fit:contain;background:#17130e;border-radius:8px}
+.news-feature-image{display:block;width:100%;max-height:520px;object-fit:contain;background:#17130e;border-radius:8px}.news-feature-jantar{margin-top:24px}.jantar-label{min-height:250px;border:5px double #b97820;border-radius:12px;background:radial-gradient(circle at 50% 40%,#f8c45b,#6b260b 72%);color:#fff2cf;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;text-shadow:2px 3px 3px #351000;box-shadow:inset 0 0 0 5px #3a1608,0 5px 15px #70400b55}.jantar-label strong{font: bold clamp(30px,5vw,46px) Georgia,serif;letter-spacing:2px}.jantar-label span{font:bold 12px Georgia,serif;letter-spacing:2px;margin-top:8px}
 .news-current{display:inline-block;color:#5b3710;font-size:12px;font-weight:700;letter-spacing:1.7px}.news-current:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#4b8a3e;margin-right:9px;animation:pulse 1.5s infinite}
 .news-feature h2{font-size:clamp(34px,5vw,54px);line-height:1.03;letter-spacing:-2px;margin:18px 0}.news-feature p{font-size:18px;max-width:480px;color:#45331b}
 .timeline-title{font-size:32px;letter-spacing:-1px;margin:66px 0 25px;border-bottom:1px solid var(--line);padding-bottom:14px}
@@ -26,7 +26,7 @@ main{max-width:1120px;margin:auto;padding:70px 24px 90px}.eyebrow{font-size:12px
 .news-stage{font-size:11px;letter-spacing:2px;font-weight:700;color:#75501c}.news-event h3{font-size:22px;margin:5px 0}.news-event p{font-size:15px;color:#55442b;margin:0}
 footer{max-width:1120px;margin:auto;padding:24px;border-top:1px solid var(--line);color:#65502d;font-size:13px;display:flex;justify-content:space-between}
 @keyframes pulse{50%{opacity:.35;transform:scale(.82)}}@keyframes brew{50%{transform:translateY(-4px) rotate(-5deg)}}@keyframes steam{0%{transform:translateY(12px) scale(.5);opacity:0}40%{opacity:.9}100%{transform:translateY(-18px) scale(1.3);opacity:0}}@keyframes rise{0%{transform:translateY(8px);opacity:0}30%{opacity:1}100%{transform:translateY(-38px);opacity:0}}@keyframes rock{50%{transform:rotate(5deg)}}
-@media(max-width:760px){.nav-wrap{min-height:64px;padding:8px 16px}.logo{height:42px}.brand-name{font-size:22px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:100%;left:12px;right:12px;background:#fff0cc;border:1px solid var(--line);padding:8px;box-shadow:0 10px 25px #0002;flex-direction:column;align-items:stretch;gap:0}.main-nav.is-open{display:flex}.main-nav a{padding:13px 12px;font-size:15px}.main-nav a.active{border:0;background:#f5d58f}main{padding:45px 18px 65px}.page-title{margin-bottom:28px}.news-feature{grid-template-columns:1fr;gap:22px;padding:16px}.news-feature-image{max-height:440px}.news-feature p{font-size:16px}.timeline-title{margin-top:48px}.news-timeline{grid-template-columns:1fr;gap:13px}.news-event{padding:18px;gap:15px;min-height:155px}.news-icon{flex-basis:70px;width:70px;height:70px;font-size:34px}.news-event h3{font-size:19px}footer{display:block;padding:22px 18px}footer span{display:block}}
+@media(max-width:760px){.nav-wrap{min-height:64px;padding:8px 16px}.logo{height:42px}.brand-name{font-size:22px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:100%;left:12px;right:12px;background:#fff0cc;border:1px solid var(--line);padding:8px;box-shadow:0 10px 25px #0002;flex-direction:column;align-items:stretch;gap:0}.main-nav.is-open{display:flex}.main-nav a{padding:13px 12px;font-size:15px}.main-nav a.active{border:0;background:#f5d58f}main{padding:45px 18px 65px}.page-title{margin-bottom:28px}.news-feature{grid-template-columns:1fr;gap:22px;padding:16px}.news-feature-image{max-height:440px}.jantar-label{min-height:180px}.news-feature p{font-size:16px}.timeline-title{margin-top:48px}.news-timeline{grid-template-columns:1fr;gap:13px}.news-event{padding:18px;gap:15px;min-height:155px}.news-icon{flex-basis:70px;width:70px;height:70px;font-size:34px}.news-event h3{font-size:19px}footer{display:block;padding:22px 18px}footer span{display:block}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -41,10 +41,19 @@ footer{max-width:1120px;margin:auto;padding:24px;border-top:1px solid var(--line
 <section class="section news-section" id="novinky">
 
 <article class="news-feature">
+  <img class="news-feature-image" src="undefined" alt="Etiketa Belzebub" loading="lazy"/>
   <div class="news-feature-copy">
-    <span class="news-current">● AKTUÁLNĚ V HEŘMIKOVI</span>
-    <h2>Jantar právě zdárně kvasí 🍺</h2>
-    <p>Belzebub se bohužel nevyvedl. I takový je život a ne každá várka se povede. Nevzdáváme to ale – teď už nám zdárně kvasí Jantar, tak snad se tentokrát všechno podaří!</p>
+    <span class="news-current">● NOVINKA Z HEŘMIKOVA</span>
+    <h2>Belzebub právě kvasí… a bohužel se nevydařil</h2>
+    <p>O Belzebubovi jsme psali jako o várce, která právě kvasí. Bohužel se nakonec nepovedl. I takový je život a ne každá várka se podaří – příště to zkusíme znovu.</p>
+  </div>
+</article>
+<article class="news-feature news-feature-jantar">
+  <div class="jantar-label" role="img" aria-label="Jantar – pivo pro pořádný pitomce">🍺<strong>JANTAR</strong><span>NEPIVOVAR HEŘMÍK</span></div>
+  <div class="news-feature-copy">
+    <span class="news-current">● PRÁVĚ KVASÍ</span>
+    <h2>Jantar už zdárně kvasí!</h2>
+    <p>Teď už nám zdárně kvasí Jantar, tak snad se tentokrát všechno podaří. Držte mu palce! 🍻</p>
   </div>
 </article>
 </section>
